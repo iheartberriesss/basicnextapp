@@ -1,0 +1,24 @@
+{
+  "files.associations": {
+    "postgresql/**/*.sql": "postgres"
+  },
+  "[sql]": {
+    "sqltools.defaultEngine": "PostgreSQL"
+  },
+  "[postgres]": {
+    "editor.defaultFormatter": "ms-mssql.mssql"
+  },
+  "sqltools.connections": [
+    {
+      "name": "PostgreSQL",
+      "driver": "PostgreSQL",
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 5432,
+      "database": "postgres",
+      "username": "postgres",
+      "password": "password"
+    }
+  ],
+  "mssql.lintingEnabled": false
+}

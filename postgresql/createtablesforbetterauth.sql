@@ -81,10 +81,19 @@ CREATE TABLE public.roles (
 
 -- 6. UsersRoles Join Table
 CREATE TABLE public.usersroles (
-    id TEXT PRIMARY KEY, -- Changed to TEXT for consistency
     "userId" TEXT NOT NULL REFERENCES public.users(id) ON DELETE CASCADE,
-    "roleId" TEXT NOT NULL REFERENCES public.roles(id) ON DELETE CASCADE
+    "roleId" TEXT NOT NULL REFERENCES public.roles(id) ON DELETE CASCADE,
+    "createdAt" TIMESTAMP NOT NULL DEFAULT NOW(),
+    PRIMARY KEY ("userId", "roleId")
 );
+
+-- =========================================
+-- INDEXES (for performance)
+-- =========================================
+CREATE INDEX idx_sessions_userid ON public.sessions("userId");
+CREATE INDEX idx_accounts_userid ON public.accounts("userId");
+CREATE INDEX idx_usersroles_userid ON public.usersroles("userId");
+CREATE INDEX idx_usersroles_roleid ON public.usersroles("roleId");
 
 -- =========================================
 -- GRANTS
