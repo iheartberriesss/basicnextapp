@@ -8,9 +8,9 @@ import ConfirmModal from "@/components/ConfirmModal";
 import { showMessage } from "@/components/MessageModal";
 import SessionTimeoutWrapper from "@/components/SessionTimeoutWrapper";
 import SessionSync from "@/components/SessionSync";
-import EditUserModal from "./admin/users/EditUserModal";
-import ChangeUserPasswordModal from "./admin/users/ChangeUserPasswordModal";
-import { getMyProfile, updateMyProfile, changeMyPassword, UserProfile } from "./actions";
+import EditUserModal from "./dashboard/admin/users/EditUserModal";
+import ChangeUserPasswordModal from "./dashboard/admin/users/ChangeUserPasswordModal";
+import { getMyProfile, updateMyProfile, changeMyPassword, UserProfile } from "./dashboard/actions";
 
 // --- Reusable Dropdown Component ---
 interface NavItem {

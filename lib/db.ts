@@ -16,7 +16,7 @@ const connectionConfig = {
   connectionTimeoutMillis: 2000,
 };
 
-// Fallback to connection string if individual vars are missing but DATABASE_URL is present
+// Fallback to connection string if individual vars are missing but DATABASE_Ugit remote -vRL is present
 const finalConfig = (process.env.DB_HOST) 
   ? connectionConfig 
   : { 
